@@ -18,7 +18,7 @@ This menu wins over the [Automation + script context menu](Automation-script-con
 
 ## Turn it on
 
-It's on by default. Press `Cmd/Ctrl + Shift + M` (or run `HAMods.openSettings()` in the browser console) and switch on **Editor row context menu**.
+It's on by default. Press `Cmd/Ctrl + Shift + M` (or run `HATweaks.openSettings()` in the browser console) and switch on **Editor row context menu**.
 
 ## Options
 
@@ -47,4 +47,4 @@ Building-block children resolve their index inside their parent, not the top-lev
 
 **Why did everything stay collapsed after Duplicate?**
 
-That's the point. The mod snapshots all rows and panels first and restores them collapse-only afterward; unknown states are never touched, and the new row inherits its source's state.
+That's the point. The tweak snapshots all rows and panels first and restores them collapse-only afterward; unknown states are never touched, and the new row inherits its source's state.

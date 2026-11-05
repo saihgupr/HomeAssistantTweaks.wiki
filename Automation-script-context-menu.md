@@ -8,11 +8,11 @@ Right-click an automation or script entity row in a dashboard, a Lovelace card, 
 - **Delete:** asks for confirmation, then deletes through HA's native config API.
 - **Close it:** click outside the menu, right-click the backdrop, or press **Escape**.
 
-The menu stays out of your way: right-clicks inside text fields, dialogs, dropdowns, more-info popups, and the mod's own UI pass through to the browser. Inside `/config/automation/edit/*` and `/config/script/edit/*` this menu yields to the [Editor row context menu](Editor-row-context-menu), so a right-click on a trigger/condition/action row never shows Edit/Delete here.
+The menu stays out of your way: right-clicks inside text fields, dialogs, dropdowns, more-info popups, and the tweak's own UI pass through to the browser. Inside `/config/automation/edit/*` and `/config/script/edit/*` this menu yields to the [Editor row context menu](Editor-row-context-menu), so a right-click on a trigger/condition/action row never shows Edit/Delete here.
 
 ## Turn it on
 
-It's on by default. Press `Cmd/Ctrl + Shift + M` (or run `HAMods.openSettings()` in the browser console) and switch on **Automation + script context menu**.
+It's on by default. Press `Cmd/Ctrl + Shift + M` (or run `HATweaks.openSettings()` in the browser console) and switch on **Automation + script context menu**.
 
 ## Options
 
@@ -39,4 +39,4 @@ That's intentional. Moving your finger more than ~10 px, or scrolling at all, ca
 
 **I turned every item off and now I get a toast.**
 
-That's the mod telling you the menu would be empty. Press `Cmd/Ctrl + Shift + M` and switch at least one item back on.
+That's the tweak telling you the menu would be empty. Press `Cmd/Ctrl + Shift + M` and switch at least one item back on.

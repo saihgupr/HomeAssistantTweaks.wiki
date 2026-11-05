@@ -13,7 +13,7 @@ The button lives in the editor's `hass-subpage` toolbar and tracks the live stat
 
 ## Turn it on
 
-It's on by default. Press `Cmd/Ctrl + Shift + M` (or run `HAMods.openSettings()` in the browser console) and switch on **Auto-collapse editor**. There are no per-item switches — it's one toggle.
+It's on by default. Press `Cmd/Ctrl + Shift + M` (or run `HATweaks.openSettings()` in the browser console) and switch on **Auto-collapse editor**. There are no per-item switches — it's one toggle.
 
 ## FAQ
 
