@@ -8,7 +8,7 @@ Right-click anything in a Lovelace view that has a `hold_action`: cards, tiles, 
 - If it has a tap target but no hold action, the entity's more-info dialog opens instead.
 - If there's nothing to act on, the browser menu is left alone.
 
-Touch behavior is unchanged — long-press still works as before. Real right-click / Ctrl-click only; keyboard context-menu keys (Shift+F10) and assistive tech stay native. Text fields, inputs, dialogs, and HA Mods' own menus are never intercepted. Where the [Automation + script context menu](Automation-script-context-menu) or [Dashboard empty-space menu](Dashboard-empty-space-menu) owns the target, this mod yields.
+Touch behavior is unchanged — long-press still works as before. Real right-click / Ctrl-click only; keyboard context-menu keys (Shift+F10) and assistive tech stay native. Text fields, inputs, dialogs, and the mod's own menus are never intercepted. Where the [Automation + script context menu](Automation-script-context-menu) or [Dashboard empty-space menu](Dashboard-empty-space-menu) owns the target, this mod yields.
 
 ## Turn it on
 

@@ -1,4 +1,4 @@
-# HA Mods
+# Home Assistant Tweaks
 
 Small, native-feeling quality-of-life mods for Home Assistant's frontend. Turn them on and off with `Cmd/Ctrl + Shift + M`, or with `HAMods.openSettings()` in the browser console.
 

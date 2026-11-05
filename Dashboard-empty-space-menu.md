@@ -8,7 +8,7 @@ Right-click blank Lovelace canvas — the view background between cards. On touc
 - **New Script:** opens `/config/script/edit/new` in place.
 - **Close it:** click outside the menu, right-click the backdrop, or press **Escape**.
 
-It only fires on genuinely empty space: cards, entity rows, buttons, inputs, headers, sidebars, dialogs, and HA Mods' own UI are left alone, as are automation/script entity rows (those belong to the [Automation + script context menu](Automation-script-context-menu)).
+It only fires on genuinely empty space: cards, entity rows, buttons, inputs, headers, sidebars, dialogs, and the mod's own UI are left alone, as are automation/script entity rows (those belong to the [Automation + script context menu](Automation-script-context-menu)).
 
 ## Turn it on
 

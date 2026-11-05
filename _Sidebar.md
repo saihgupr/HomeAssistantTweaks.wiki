@@ -1,4 +1,4 @@
-# HA Mods
+# Home Assistant Tweaks
 
 - [Home](Home)
 - [Automation + script context menu](Automation-script-context-menu)

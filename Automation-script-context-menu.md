@@ -8,7 +8,7 @@ Right-click an automation or script entity row in a dashboard, a Lovelace card, 
 - **Delete:** asks for confirmation, then deletes through HA's native config API.
 - **Close it:** click outside the menu, right-click the backdrop, or press **Escape**.
 
-The menu stays out of your way: right-clicks inside text fields, dialogs, dropdowns, more-info popups, and HA Mods' own UI pass through to the browser. Inside `/config/automation/edit/*` and `/config/script/edit/*` this menu yields to the [Editor row context menu](Editor-row-context-menu), so a right-click on a trigger/condition/action row never shows Edit/Delete here.
+The menu stays out of your way: right-clicks inside text fields, dialogs, dropdowns, more-info popups, and the mod's own UI pass through to the browser. Inside `/config/automation/edit/*` and `/config/script/edit/*` this menu yields to the [Editor row context menu](Editor-row-context-menu), so a right-click on a trigger/condition/action row never shows Edit/Delete here.
 
 ## Turn it on
 
