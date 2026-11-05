@@ -2,7 +2,7 @@
 
 > Right-click (or long-press on touch) an automation or script row to jump straight to Edit or Delete, in place, without a page reload.
 
-`Status: Stable` · `Default: On` · Settings: `Cmd/Ctrl + Shift + M`
+`Status: Stable` · `Default: Off` · Settings: `Cmd/Ctrl + Shift + M`
 
 ## Use it
 
@@ -16,7 +16,7 @@ The menu stays out of your way: right-clicks inside text fields, dialogs, dropdo
 
 ## Turn it on
 
-It's on by default. Press `Cmd/Ctrl + Shift + M` (or run `HATweaks.openSettings()` in the browser console) and switch on **Automation + script context menu**.
+It's off by default — fresh installs start clean and you switch on what you want. Updates never change your saved toggles. Press `Cmd/Ctrl + Shift + M` (or run `HATweaks.openSettings()` in the browser console) and switch on **Automation + script context menu**.
 
 ## Options
 

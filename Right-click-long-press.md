@@ -2,7 +2,7 @@
 
 > Right-click a Lovelace card, tile, badge, or entity row to fire its hold action instantly — usually more-info — instead of waiting ~500 ms for click-and-hold.
 
-`Status: Stable` · `Default: On` · Settings: `Cmd/Ctrl + Shift + M`
+`Status: Stable` · `Default: Off` · Settings: `Cmd/Ctrl + Shift + M`
 
 ## Use it
 
@@ -16,7 +16,7 @@ Touch behavior is unchanged — long-press still works as before. Real right-cli
 
 ## Turn it on
 
-It's on by default. Press `Cmd/Ctrl + Shift + M` (or run `HATweaks.openSettings()` in the browser console) and switch on **Right-click = long press**. There are no per-item switches.
+It's off by default — fresh installs start clean and you switch on what you want. Updates never change your saved toggles. Press `Cmd/Ctrl + Shift + M` (or run `HATweaks.openSettings()` in the browser console) and switch on **Right-click = long press**. There are no per-item switches.
 
 ## FAQ
 

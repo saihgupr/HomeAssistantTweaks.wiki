@@ -2,7 +2,7 @@
 
 > Right-click (or long-press on touch) empty dashboard space to draft a New Automation or New Script, in place.
 
-`Status: Stable` · `Default: On` · Settings: `Cmd/Ctrl + Shift + M`
+`Status: Stable` · `Default: Off` · Settings: `Cmd/Ctrl + Shift + M`
 
 ## Use it
 
@@ -16,7 +16,7 @@ It only fires on genuinely empty space: cards, entity rows, buttons, inputs, hea
 
 ## Turn it on
 
-It's on by default. Press `Cmd/Ctrl + Shift + M` (or run `HATweaks.openSettings()` in the browser console) and switch on **Dashboard empty-space menu**.
+It's off by default — fresh installs start clean and you switch on what you want. Updates never change your saved toggles. Press `Cmd/Ctrl + Shift + M` (or run `HATweaks.openSettings()` in the browser console) and switch on **Dashboard empty-space menu**.
 
 ## Options
 
