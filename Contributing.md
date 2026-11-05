@@ -68,7 +68,7 @@ Option | What it does | Default
 - Every `(Slug)` link resolves to an existing page.
 - Added to the [Home](Home) All-tweaks table with the correct Status.
 - Added to `_Sidebar.md` under the correct section.
-- Facts verified against `ha-tweaks.js` v1.9.0 behavior (defaults, routes, console helpers).
+- Facts verified against the current `ha-tweaks.js` behavior (defaults, routes, console helpers).
 
 ## Related
 

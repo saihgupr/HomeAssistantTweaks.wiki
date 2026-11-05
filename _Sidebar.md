@@ -17,6 +17,10 @@
 - [Right-click = long press](Right-click-long-press)
 - [Chips: show after active for](Chips-show-after-active-for)
 
+### Sidebar
+
+- [Marketplace sidebar entry](Marketplace-sidebar-entry)
+
 ### Help
 
 - [FAQ](FAQ)
