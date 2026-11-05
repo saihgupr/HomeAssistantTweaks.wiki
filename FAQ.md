@@ -69,6 +69,13 @@ The file was renamed to `ha-tweaks.js`. Update your `extra_module_url` to `/loca
 </details>
 
 <details>
+<summary><b>How do I reorder the sidebar?</b></summary>
+
+Switch on **Drag to reorder sidebar** in settings, then drag any main-navigation item up or down. Mouse lifts as soon as you move; touch lifts after a short hold. The order saves to Home Assistant's own sidebar user data, so it syncs across devices and matches Edit sidebar. See [Drag to reorder sidebar](Drag-to-reorder-sidebar).
+
+</details>
+
+<details>
 <summary><b>How do I get the Marketplace into the sidebar?</b></summary>
 
 Add the `panel_custom` block from [Marketplace sidebar entry](Marketplace-sidebar-entry), copy `marketplace-redirect.js` to `<config>/www/`, and restart Home Assistant. The item then shows in the sidebar and in Edit sidebar like any built-in entry. It is admin-only by design.
