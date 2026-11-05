@@ -2,7 +2,7 @@
 
 > Small, native-feeling quality-of-life tweaks for the Home Assistant frontend. No YAML edits, no restarts — just toggle and go.
 
-`Docs for v1.13.1` · Settings: **`Cmd/Ctrl + Shift + M`** · Console: `HATweaks.openSettings()`
+`Docs for v1.13.2` · Settings: **`Cmd/Ctrl + Shift + M`** · Console: `HATweaks.openSettings()`
 
 ---
 
@@ -10,7 +10,7 @@
 
 1. Install via **HACS -> Custom repositories** (category **Plugin**) or copy `ha-tweaks.js` to `<config>/www/`.
 2. Add the `extra_module_url` loader line from the [main repo README](https://github.com/saihgupr/HomeAssistantTweaks#installation).
-3. Hard-refresh (`Cmd/Ctrl + Shift + R`), confirm `[HA Tweaks v1.13.1] Initialized` in the console.
+3. Hard-refresh (`Cmd/Ctrl + Shift + R`), confirm `[HA Tweaks v1.13.2] Initialized` in the console.
 4. Press **`Cmd/Ctrl + Shift + M`** anywhere in HA to toggle tweaks. Changes apply instantly and sync per HA user across desktop and the Companion App.
 
 > [!TIP]
