@@ -1,0 +1,34 @@
+Right-click (or long-press on touch) empty dashboard space to draft a New Automation or New Script, in place.
+
+## Use it
+
+Right-click blank Lovelace canvas — the view background between cards. On touch, press and hold about 550 ms without scrolling.
+
+- **New Automation:** opens `/config/automation/edit/new` in place (no full page reload).
+- **New Script:** opens `/config/script/edit/new` in place.
+- **Close it:** click outside the menu, right-click the backdrop, or press **Escape**.
+
+It only fires on genuinely empty space: cards, entity rows, buttons, inputs, headers, sidebars, dialogs, and HA Mods' own UI are left alone, as are automation/script entity rows (those belong to the [Automation + script context menu](Automation-script-context-menu)).
+
+## Turn it on
+
+It's on by default. Press `Cmd/Ctrl + Shift + M` (or run `HAMods.openSettings()` in the browser console) and switch on **Dashboard empty-space menu**.
+
+## Options
+
+On the same page, under **Dashboard empty-space menu**:
+
+Option | What it does | To begin with
+--- | --- | ---
+**New Automation** | Opens the new-automation editor in place | On
+**New Script** | Opens the new-script editor in place | On
+
+## FAQ
+
+**Why doesn't right-click do anything on a card?**
+
+You're not on empty space. Cards and rows have their own handlers ([Right-click = long press](Right-click-long-press) and the automation menu). Aim for the gaps between cards.
+
+**Why doesn't the menu open while I'm scrolling on touch?**
+
+Moving your finger more than ~10 px, or any scroll, cancels the timer. Lift, then press-and-hold still on the background.
