@@ -2,7 +2,7 @@
 
 > Small, native-feeling quality-of-life tweaks for the Home Assistant frontend. No YAML edits, no restarts — just toggle and go.
 
-`Docs for v1.12.0` · Settings: **`Cmd/Ctrl + Shift + M`** · Console: `HATweaks.openSettings()`
+`Docs for v1.13.0` · Settings: **`Cmd/Ctrl + Shift + M`** · Console: `HATweaks.openSettings()`
 
 ---
 
@@ -10,7 +10,7 @@
 
 1. Install via **HACS -> Custom repositories** (category **Plugin**) or copy `ha-tweaks.js` to `<config>/www/`.
 2. Add the `extra_module_url` loader line from the [main repo README](https://github.com/saihgupr/HomeAssistantTweaks#installation).
-3. Hard-refresh (`Cmd/Ctrl + Shift + R`), confirm `[HA Tweaks v1.12.0] Initialized` in the console.
+3. Hard-refresh (`Cmd/Ctrl + Shift + R`), confirm `[HA Tweaks v1.13.0] Initialized` in the console.
 4. Press **`Cmd/Ctrl + Shift + M`** anywhere in HA to toggle tweaks. Changes apply instantly and sync per HA user across desktop and the Companion App.
 
 > [!TIP]
@@ -26,6 +26,7 @@
 | **Calmer editor** | Editors open collapsed with a Collapse All / Expand All button | [Auto-collapse editor](Auto-collapse-editor) |
 | **Faster dashboards** | Instant hold actions, smarter Mushroom chips | [Right-click = long press](Right-click-long-press) |
 | **Sidebar** | A native Marketplace entry in the sidebar and Edit sidebar | [Marketplace sidebar entry](Marketplace-sidebar-entry) |
+| **Sidebar** | Drag sidebar items into any order you like | [Drag to reorder sidebar](Drag-to-reorder-sidebar) |
 
 ---
 
@@ -40,6 +41,7 @@
 | **Right-click = long press** | Right-click cards, tiles, badges, rows to fire `hold_action` instantly | Stable | [Guide](Right-click-long-press) |
 | **Chips: show after active for** | Mushroom chips with `for:` stay hidden until the state holds that long | Stable | [Guide](Chips-show-after-active-for) |
 | **Marketplace sidebar entry** | Native `panel_custom` item for the Marketplace (Edit-sidebar visible, synced, admin-only) | Stable | [Guide](Marketplace-sidebar-entry) |
+| **Drag to reorder sidebar** | Hold and drag sidebar items; saves to HA's own sidebar order | Stable | [Guide](Drag-to-reorder-sidebar) |
 
 Sub-item toggles marked *(in progress)* in the Options tables are off by default and under development — everything else starts off too, so you switch on only what you want. Your saved toggles carry over across updates.
 

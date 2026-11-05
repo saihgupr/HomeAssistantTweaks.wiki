@@ -2,7 +2,7 @@
 
 > Fast answers to the most common "why doesn't it…?" moments. Tweak-specific detail lives on each guide page.
 
-`Docs for v1.12.0` · Settings: `Cmd/Ctrl + Shift + M` · Console: `HATweaks.openSettings()`
+`Docs for v1.13.0` · Settings: `Cmd/Ctrl + Shift + M` · Console: `HATweaks.openSettings()`
 
 ---
 
@@ -64,7 +64,7 @@ Disable with `delete localStorage.ha_tweaks_debug`. Other helpers: `HATweaks.ope
 <details>
 <summary><b>I upgraded from v1.8.2 (HA Mods) and nothing loads. What changed?</b></summary>
 
-The file was renamed to `ha-tweaks.js`. Update your `extra_module_url` to `/local/ha-tweaks.js?v=1.12.0` (manual) or `/hacsfiles/HomeAssistantTweaks/ha-tweaks.js?v=1.12.0` (HACS). Your toggles migrate automatically, and `HAMods` still works as a console alias for `HATweaks`.
+The file was renamed to `ha-tweaks.js`. Update your `extra_module_url` to `/local/ha-tweaks.js?v=1.13.0` (manual) or `/hacsfiles/HomeAssistantTweaks/ha-tweaks.js?v=1.13.0` (HACS). Your toggles migrate automatically, and `HAMods` still works as a console alias for `HATweaks`.
 
 </details>
 

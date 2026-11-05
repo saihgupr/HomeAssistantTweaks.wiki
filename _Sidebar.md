@@ -20,6 +20,7 @@
 ### Sidebar
 
 - [Marketplace sidebar entry](Marketplace-sidebar-entry)
+- [Drag to reorder sidebar](Drag-to-reorder-sidebar)
 
 ### Help
 
