@@ -1,4 +1,8 @@
-Right-click (or long-press on touch) empty dashboard space to draft a New Automation or New Script, in place.
+# Dashboard empty-space menu
+
+> Right-click (or long-press on touch) empty dashboard space to draft a New Automation or New Script, in place.
+
+`Status: Stable` · `Default: On` · Settings: `Cmd/Ctrl + Shift + M`
 
 ## Use it
 
@@ -32,3 +36,12 @@ You're not on empty space. Cards and rows have their own handlers ([Right-click 
 **Why doesn't the menu open while I'm scrolling on touch?**
 
 Moving your finger more than ~10 px, or any scroll, cancels the timer. Lift, then press-and-hold still on the background.
+
+---
+
+## Related
+
+- [Automation + script context menu](Automation-script-context-menu) — right-click automation and script rows
+- [Right-click = long press](Right-click-long-press) — right-click cards and tiles
+
+**Next:** [Right-click = long press](Right-click-long-press) · [Back to Home](Home)

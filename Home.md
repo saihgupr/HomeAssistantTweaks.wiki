@@ -1,79 +1,64 @@
 # Home Assistant Tweaks Wiki
 
-Welcome to the Home Assistant Tweaks documentation. Here you will find detailed guides, options, and troubleshooting for every tweak included in the suite.
+> Small, native-feeling quality-of-life tweaks for the Home Assistant frontend. No YAML edits, no restarts — just toggle and go.
 
-Open the in-app settings anytime with **`Cmd/Ctrl + Shift + M`** (or `HATweaks.openSettings()` in the browser console) to toggle any tweak or sub-feature. Changes apply immediately with zero reloads and sync per Home Assistant user account across desktop and the Companion App.
-
----
-
-## All Tweaks Directory
-
-### Context Menus
-
-| Tweak | What it does | Details |
-|---|---|:---:|
-| **Automation + Script Context Menu** | Right-click (or long-press on touch) any automation or script row to Edit or Delete in place without full page reloads. | [Guide](Automation-script-context-menu) |
-| **Editor Row Context Menu** | Right-click any trigger, condition, or action in the automation/script visual editor for Duplicate, Copy, Cut, YAML toggle, Disable/Enable, Run action, and Delete. | [Guide](Editor-row-context-menu) |
-| **Dashboard Empty-Space Menu** | Right-click any blank area on your Lovelace dashboards to quickly create a New Automation or New Script. | [Guide](Dashboard-empty-space-menu) |
-
-### Editor Enhancements
-
-| Tweak | What it does | Details |
-|---|---|:---:|
-| **Auto-Collapse Editor** | Opens automation and script editors with blocks collapsed by default. Includes a convenient "Collapse All / Expand All" toolbar button. | [Guide](Auto-collapse-editor) |
-
-### Lovelace & Dashboard Controls
-
-| Tweak | What it does | Details |
-|---|---|:---:|
-| **Right-Click = Long Press** | Right-click any Lovelace card, tile, badge, or entity row to fire its `hold_action` (or more-info dialog) immediately without the default 500 ms delay. | [Guide](Right-click-long-press) |
-| **Chips: Show After Active For** | Mushroom `chips-card` chips configured with `for:` / `active_for:` / `show_for:` / `duration:` stay hidden until their entity has remained in the target state for that duration. | [Guide](Chips-show-after-active-for) |
+`Docs for v1.9.0` · Settings: **`Cmd/Ctrl + Shift + M`** · Console: `HATweaks.openSettings()`
 
 ---
 
-## Tweaks and Toggles Reference
+## Quick start
 
-| Toggle | Scope / Location | Default |
-|---|---|:---:|
-| **Automation + script context menu** | Dashboards, `/config` tables | `On` |
-| ↳ `Edit` | Menu item → `/config/automation/edit/<id>` in place | `On` |
-| ↳ `Delete` | Menu item → confirm, then delete via HA config API | `On` |
-| ↳ `Run` *(in progress)* | Menu item → trigger now with confirmation toast | `Off` |
-| ↳ `Turn on/off` *(in progress)* | Menu item → toggle automation state | `Off` |
-| ↳ `View traces` *(in progress)* | Menu item → trace page in place | `Off` |
-| ↳ `Copy entity ID` *(in progress)* | Menu item → copies e.g. `automation.morning_routine` | `Off` |
-| **Editor row context menu** | `/config/automation/edit/*`, `/config/script/edit/*` | `On` |
-| **Auto-collapse editor** | Same editor routes, plus toolbar button | `On` |
-| **Dashboard empty-space menu** | Lovelace view backgrounds | `On` |
-| ↳ `New Automation` | Empty-space item | `On` |
-| ↳ `New Script` | Empty-space item | `On` |
-| **Right-click = long press** | Lovelace cards, tiles, badges | `On` |
-| **Chips: show after active for** | Mushroom `chips-card` chips (`for:`, etc.; state defaults to `on`) | `On` |
+1. Install via **HACS -> Custom repositories** (category **Plugin**) or copy `ha-tweaks.js` to `<config>/www/`.
+2. Add the `extra_module_url` loader line from the [main repo README](https://github.com/saihgupr/HomeAssistantTweaks#installation).
+3. Hard-refresh (`Cmd/Ctrl + Shift + R`), confirm `[HA Tweaks v1.9.0] Initialized` in the console.
+4. Press **`Cmd/Ctrl + Shift + M`** anywhere in HA to toggle tweaks. Changes apply instantly and sync per HA user across desktop and the Companion App.
+
+> [!TIP]
+> The settings-modal header (`HA Tweaks vX.Y.Z`) is the source of truth for which version your browser is running — not the `?v=` in your config.
 
 ---
 
-## Adding a New Tweak Page
+## Browse by category
 
-To document a new tweak, create a markdown page named exactly matching the tweak title in Settings, follow the template below, and link it from `_Sidebar.md` and this page.
+| Category | What you get | Start here |
+|---|---|---|
+| **Context menus** | Right-click automations, scripts, editor rows, and empty dashboard space | [Automation + script context menu](Automation-script-context-menu) |
+| **Calmer editor** | Editors open collapsed with a Collapse All / Expand All button | [Auto-collapse editor](Auto-collapse-editor) |
+| **Faster dashboards** | Instant hold actions, smarter Mushroom chips | [Right-click = long press](Right-click-long-press) |
 
-### Page Template
+---
 
-```md
-One or two sentences on what it does.
+## All tweaks
 
-## Use it
+| Tweak | What it does | Status | Guide |
+|---|---|:---:|:---:|
+| **Automation + script context menu** | Right-click any automation/script row for Edit / Delete in place | Stable | [Guide](Automation-script-context-menu) |
+| **Editor row context menu** | Right-click trigger / condition / action rows for Duplicate, Copy, Cut, YAML toggle, Disable, Run, Delete | Stable | [Guide](Editor-row-context-menu) |
+| **Auto-collapse editor** | Editors open collapsed + toolbar Collapse All / Expand All | Stable | [Guide](Auto-collapse-editor) |
+| **Dashboard empty-space menu** | Right-click blank dashboard canvas for New Automation / New Script | Stable | [Guide](Dashboard-empty-space-menu) |
+| **Right-click = long press** | Right-click cards, tiles, badges, rows to fire `hold_action` instantly | Stable | [Guide](Right-click-long-press) |
+| **Chips: show after active for** | Mushroom chips with `for:` stay hidden until the state holds that long | Stable | [Guide](Chips-show-after-active-for) |
 
-How to trigger it, and how to dismiss it.
+Sub-item toggles marked *(in progress)* in the Options tables are off by default and under development — everything else is on out of the box.
 
-## Turn it on
+---
 
-It's on by default. Press `Cmd/Ctrl + Shift + M` and switch on **Title, as in Settings**. Or run `HATweaks.openSettings()` in the browser console.
+## Suggested reading order
 
-## Options
+1. **[Automation + script context menu](Automation-script-context-menu)** — the most-used tweak; start here.
+2. **[Editor row context menu](Editor-row-context-menu)** + **[Auto-collapse editor](Auto-collapse-editor)** — the editor combination.
+3. **[FAQ](FAQ)** — answers to the most common questions.
+4. **[Contributing](Contributing)** — how to add a tweak page in 5 steps.
 
-On the same page, under the tweak name:
+---
 
-Option | What it does | Default
---- | --- | ---
-**Item** | What toggling it changes | On
-```
+## Community
+
+To document a new tweak, see **[Contributing](Contributing)** for the page template, file naming, and linking checklist.
+
+> [!NOTE]
+> Upgrading from v1.8.2 or earlier (shipped as HA Mods)? The file was renamed to `ha-tweaks.js` — update your `extra_module_url` to the new path. Toggles migrate automatically; `HATweaks` replaces `HAMods` (`HAMods` still works as an alias).
+
+---
+
+*Suggestions and bug reports -> [open an issue](https://github.com/saihgupr/HomeAssistantTweaks/issues). Stability across monthly HA releases beats new bloat.*

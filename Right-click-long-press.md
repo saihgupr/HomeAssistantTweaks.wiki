@@ -1,4 +1,8 @@
-Right-click a Lovelace card, tile, badge, or entity row to fire its hold action instantly — usually more-info — instead of waiting ~500 ms for click-and-hold.
+# Right-click = long press
+
+> Right-click a Lovelace card, tile, badge, or entity row to fire its hold action instantly — usually more-info — instead of waiting ~500 ms for click-and-hold.
+
+`Status: Stable` · `Default: On` · Settings: `Cmd/Ctrl + Shift + M`
 
 ## Use it
 
@@ -27,3 +31,12 @@ Nested controls resolve at the cursor: a tile icon inside its tile behaves like 
 **Why nothing after I long-pressed on iOS?**
 
 iOS fires a synthetic `contextmenu` after a long-press, which already did its thing. The tweak ignores context menus within ~1.5 s of a real touch so you don't get a double fire.
+
+---
+
+## Related
+
+- [Dashboard empty-space menu](Dashboard-empty-space-menu) — right-click blank dashboard space
+- [Chips: show after active for](Chips-show-after-active-for) — duration-gated Mushroom chips
+
+**Next:** [Chips: show after active for](Chips-show-after-active-for) · [Back to Home](Home)

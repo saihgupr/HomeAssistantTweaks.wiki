@@ -1,0 +1,83 @@
+# FAQ
+
+> Fast answers to the most common "why doesn't it…?" moments. Tweak-specific detail lives on each guide page.
+
+`Docs for v1.9.0` · Settings: `Cmd/Ctrl + Shift + M` · Console: `HATweaks.openSettings()`
+
+---
+
+<details>
+<summary><b>How do I confirm which version the browser is actually running?</b></summary>
+
+Press `Cmd/Ctrl + Shift + M` — the settings header shows `HA Tweaks vX.Y.Z`. That is the source of truth, not the `?v=` in your config. You can also run `HATweaks.version` in the console.
+
+</details>
+
+<details>
+<summary><b>Do I need to reload or edit YAML to toggle something?</b></summary>
+
+No. Press `Cmd/Ctrl + Shift + M`, flip the switch, and it takes effect immediately. Toggles persist per HA user and sync across desktop and the Companion App.
+
+</details>
+
+<details>
+<summary><b>It says "No UI ID" on Edit/Delete. Why?</b></summary>
+
+That entry is YAML-defined without a UI id, so Home Assistant itself cannot open it in the visual editor. Give it an `id:` in YAML to enable editing. See [Automation + script context menu](Automation-script-context-menu).
+
+</details>
+
+<details>
+<summary><b>Will this break when Home Assistant updates?</b></summary>
+
+Each tweak is fault-isolated in a central `TweakRegistry`: if an upstream DOM change breaks one tweak, it logs a warning and steps aside. The frontend and other tweaks keep working. Report breakage via [issues](https://github.com/saihgupr/HomeAssistantTweaks/issues) with the debug flag below.
+
+</details>
+
+<details>
+<summary><b>Does it work in the Companion App?</b></summary>
+
+Yes. Toggles sync per user, and press-and-hold touch gestures are supported on iOS and Android. A press must hold ~550 ms without moving more than ~10 px — scrolling cancels it so menus never hijack a swipe.
+
+</details>
+
+<details>
+<summary><b>I turned every menu item off and now I get a toast. Why?</b></summary>
+
+That tweak is telling you its menu would be empty. Re-open settings (`Cmd/Ctrl + Shift + M`) and switch at least one item back on.
+
+</details>
+
+<details>
+<summary><b>How do I collect debug logs for an issue?</b></summary>
+
+Run this in the browser console, reproduce the problem, then copy the `[HA Tweaks …]` lines:
+
+```js
+localStorage.ha_tweaks_debug = '1';
+```
+
+Disable with `delete localStorage.ha_tweaks_debug`. Other helpers: `HATweaks.openSettings()`, `HATweaks.syncStatus()`.
+
+</details>
+
+<details>
+<summary><b>I upgraded from v1.8.2 (HA Mods) and nothing loads. What changed?</b></summary>
+
+The file was renamed to `ha-tweaks.js`. Update your `extra_module_url` to `/local/ha-tweaks.js?v=1.9.0` (manual) or `/hacsfiles/HomeAssistantTweaks/ha-tweaks.js?v=1.9.0` (HACS). Your toggles migrate automatically, and `HAMods` still works as a console alias for `HATweaks`.
+
+</details>
+
+---
+
+## Still stuck?
+
+- Check the FAQ section at the bottom of your tweak's guide page.
+- Open an [issue](https://github.com/saihgupr/HomeAssistantTweaks/issues) with: HA version, tweak name, expected vs actual, and debug-log lines.
+
+## Related
+
+- [Home](Home)
+- [Contributing](Contributing)
+
+**Next:** [Contributing](Contributing) · [Back to Home](Home)

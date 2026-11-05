@@ -1,4 +1,8 @@
-Right-click (or long-press on touch) an automation or script row to jump straight to Edit or Delete, in place, without a page reload.
+# Automation + script context menu
+
+> Right-click (or long-press on touch) an automation or script row to jump straight to Edit or Delete, in place, without a page reload.
+
+`Status: Stable` · `Default: On` · Settings: `Cmd/Ctrl + Shift + M`
 
 ## Use it
 
@@ -40,3 +44,12 @@ That's intentional. Moving your finger more than ~10 px, or scrolling at all, ca
 **I turned every item off and now I get a toast.**
 
 That's the tweak telling you the menu would be empty. Press `Cmd/Ctrl + Shift + M` and switch at least one item back on.
+
+---
+
+## Related
+
+- [Editor row context menu](Editor-row-context-menu) — right-click inside the editor itself
+- [Dashboard empty-space menu](Dashboard-empty-space-menu) — right-click blank dashboard space
+
+**Next:** [Editor row context menu](Editor-row-context-menu) · [Back to Home](Home)

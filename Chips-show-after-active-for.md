@@ -1,4 +1,8 @@
-Mushroom chips with a `for:` duration stay hidden until their entity has held the target state that long. Chips without a duration key are untouched.
+# Chips: show after active for
+
+> Mushroom chips with a `for:` duration stay hidden until their entity has held the target state that long. Chips without a duration key are untouched.
+
+`Status: Stable` · `Default: On` · Settings: `Cmd/Ctrl + Shift + M`
 
 ## Use it
 
@@ -48,3 +52,12 @@ HATweaks.chipActiveFor.isRuleMet(hass.states["climate.living_room"], { state: "c
 **Why did my chip flash visible then hide?**
 
 Mushroom re-creates chip elements on re-render. The tweak re-applies `display: none` on every scan, so a freshly rendered chip can paint one frame before the debounced (~150 ms) rescan hides it again.
+
+---
+
+## Related
+
+- [Right-click = long press](Right-click-long-press) — instant hold actions on cards and tiles
+- [FAQ](FAQ) — debugging with `HATweaks.chipActiveFor`
+
+**Next:** [FAQ](FAQ) · [Back to Home](Home)

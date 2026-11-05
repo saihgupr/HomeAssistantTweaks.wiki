@@ -1,4 +1,8 @@
-Right-click (or long-press on touch) a trigger, condition, or action row inside the automation/script editor for Duplicate, Copy, Cut, YAML toggle, Disable, Run, and Delete.
+# Editor row context menu
+
+> Right-click (or long-press on touch) a trigger, condition, or action row inside the automation/script editor for Duplicate, Copy, Cut, YAML toggle, Disable, Run, and Delete.
+
+`Status: Stable` · `Default: On` · Settings: `Cmd/Ctrl + Shift + M`
 
 ## Use it
 
@@ -48,3 +52,12 @@ Building-block children resolve their index inside their parent, not the top-lev
 **Why did everything stay collapsed after Duplicate?**
 
 That's the point. The tweak snapshots all rows and panels first and restores them collapse-only afterward; unknown states are never touched, and the new row inherits its source's state.
+
+---
+
+## Related
+
+- [Automation + script context menu](Automation-script-context-menu) — right-click rows outside the editor
+- [Auto-collapse editor](Auto-collapse-editor) — collapsed editors and the toolbar button
+
+**Next:** [Auto-collapse editor](Auto-collapse-editor) · [Back to Home](Home)

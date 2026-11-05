@@ -1,4 +1,8 @@
-Open automations and scripts without scrolling past 20 expanded action blocks. Editors start collapsed, with a Collapse All / Expand All button in the toolbar.
+# Auto-collapse editor
+
+> Open automations and scripts without scrolling past 20 expanded action blocks. Editors start collapsed, with a Collapse All / Expand All button in the toolbar.
+
+`Status: Stable` · `Default: On` · Settings: `Cmd/Ctrl + Shift + M`
 
 ## Use it
 
@@ -28,3 +32,11 @@ New rows have no prior state to restore, so the initial pass skips `row._isNew`.
 **Will it fight the sidebar / inline layout?**
 
 No. It reads the panel's `expanded` in inline mode and the inner `ha-automation-row`'s `collapsed` in sidebar (`optionsInSidebar`) mode, searching deep through nested shadow roots either way.
+
+---
+
+## Related
+
+- [Editor row context menu](Editor-row-context-menu) — row operations that preserve collapse state
+
+**Next:** [Dashboard empty-space menu](Dashboard-empty-space-menu) · [Back to Home](Home)
