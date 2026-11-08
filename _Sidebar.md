@@ -11,6 +11,8 @@
 ### Editor
 
 - [Auto-collapse editor](Auto-collapse-editor)
+- [Inline title rename](Inline-title-rename)
+- [Version history in editors](Version-history-in-editors)
 
 ### Dashboards
 

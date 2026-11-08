@@ -19,7 +19,7 @@ Copy everything below the line into your new page and fill in the brackets:
 
 > [One sentence: what it does and why it matters.]
 
-`Status: [Stable | In progress]` · `Default: [On | Off]` · Settings: `Cmd/Ctrl + Shift + M`
+`Status: [Stable | In progress]` · `Default: [On | Off]` · Settings: `T`
 
 ## Use it
 
@@ -27,7 +27,7 @@ Copy everything below the line into your new page and fill in the brackets:
 
 ## Turn it on
 
-It's [on | off] by default. Press `Cmd/Ctrl + Shift + M` (or run `HATweaks.openSettings()` in the browser console) and switch on **[Tweak Name, exactly as in Settings]**.
+It's [on | off] by default. Press `T` (or run `HATweaks.openSettings()` in the browser console) and switch on **[Tweak Name, exactly as in Settings]**.
 
 ## Options
 

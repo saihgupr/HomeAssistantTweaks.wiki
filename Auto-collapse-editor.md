@@ -2,7 +2,7 @@
 
 > Open automations and scripts without scrolling past 20 expanded action blocks. Editors start collapsed, with a Collapse All / Expand All button in the toolbar.
 
-`Status: Stable` · `Default: Off` · Settings: `Cmd/Ctrl + Shift + M`
+`Status: Stable` · `Default: Off` · Settings: `T`
 
 ## Use it
 
@@ -17,7 +17,7 @@ The button lives in the editor's `hass-subpage` toolbar and tracks the live stat
 
 ## Turn it on
 
-It's off by default — fresh installs start clean and you switch on what you want. Updates never change your saved toggles. Press `Cmd/Ctrl + Shift + M` (or run `HATweaks.openSettings()` in the browser console) and switch on **Auto-collapse editor**. There are no per-item switches — it's one toggle.
+It's off by default — fresh installs start clean and you switch on what you want. Updates never change your saved toggles. Press `T` (or run `HATweaks.openSettings()` in the browser console) and switch on **Auto-collapse editor**. There are no per-item switches — it's one toggle.
 
 ## FAQ
 

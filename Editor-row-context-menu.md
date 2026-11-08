@@ -2,7 +2,7 @@
 
 > Right-click (or long-press on touch) a trigger, condition, or action row inside the automation/script editor for Duplicate, Copy, Cut, YAML toggle, Disable, Run, and Delete.
 
-`Status: Stable` · `Default: Off` · Settings: `Cmd/Ctrl + Shift + M`
+`Status: Stable` · `Default: Off` · Settings: `T`
 
 ## Use it
 
@@ -22,7 +22,7 @@ This menu wins over the [Automation + script context menu](Automation-script-con
 
 ## Turn it on
 
-It's off by default — fresh installs start clean and you switch on what you want. Updates never change your saved toggles. Press `Cmd/Ctrl + Shift + M` (or run `HATweaks.openSettings()` in the browser console) and switch on **Editor row context menu**.
+It's off by default — fresh installs start clean and you switch on what you want. Updates never change your saved toggles. Press `T` (or run `HATweaks.openSettings()` in the browser console) and switch on **Editor row context menu**.
 
 ## Options
 

@@ -2,21 +2,21 @@
 
 > Fast answers to the most common "why doesn't it…?" moments. Tweak-specific detail lives on each guide page.
 
-`Docs for v1.13.2` · Settings: `Cmd/Ctrl + Shift + M` · Console: `HATweaks.openSettings()`
+`Docs for v1.18.19` · Settings: `T` · Console: `HATweaks.openSettings()`
 
 ---
 
 <details>
 <summary><b>How do I confirm which version the browser is actually running?</b></summary>
 
-Press `Cmd/Ctrl + Shift + M` — the settings header shows `Home Assistant Tweaks vX.Y`. That is the source of truth, not the `?v=` in your config. You can also run `HATweaks.version` in the console.
+Press `T` — the settings header shows `Home Assistant Tweaks vX.Y`. That is the source of truth, not the loader URL in your config. You can also run `HATweaks.version` in the console.
 
 </details>
 
 <details>
 <summary><b>Do I need to reload or edit YAML to toggle something?</b></summary>
 
-No. Press `Cmd/Ctrl + Shift + M`, flip the switch, and it takes effect immediately. Toggles persist per HA user and sync across desktop and the Companion App.
+No. Press `T`, flip the switch, and it takes effect immediately. Toggles persist per HA user and sync across desktop and the Companion App.
 
 </details>
 
@@ -44,7 +44,7 @@ Yes. Toggles sync per user, and press-and-hold touch gestures are supported on i
 <details>
 <summary><b>I turned every menu item off and now I get a toast. Why?</b></summary>
 
-That tweak is telling you its menu would be empty. Re-open settings (`Cmd/Ctrl + Shift + M`) and switch at least one item back on.
+That tweak is telling you its menu would be empty. Re-open settings (`T`) and switch at least one item back on.
 
 </details>
 
@@ -64,7 +64,7 @@ Disable with `delete localStorage.ha_tweaks_debug`. Other helpers: `HATweaks.ope
 <details>
 <summary><b>I upgraded from v1.8.2 (HA Mods) and nothing loads. What changed?</b></summary>
 
-The file was renamed to `ha-tweaks.js`. Update your `extra_module_url` to `/local/ha-tweaks.js?v=1.13.2` (manual) or `/hacsfiles/HomeAssistantTweaks/ha-tweaks.js?v=1.13.2` (HACS). Your toggles migrate automatically, and `HAMods` still works as a console alias for `HATweaks`.
+The file was renamed to `ha-tweaks.js`. Point `extra_module_url` at the loader instead: `/local/ha-tweaks-loader.js` (manual) or `/hacsfiles/HomeAssistantTweaks/ha-tweaks-loader.js` (HACS), then restart Home Assistant once. The loader imports the current build, so future updates only need a page reload. Your toggles migrate automatically, and `HAMods` still works as a console alias for `HATweaks`.
 
 </details>
 

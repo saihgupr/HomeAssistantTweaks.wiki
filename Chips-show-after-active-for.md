@@ -2,7 +2,7 @@
 
 > Mushroom chips with a `for:` duration stay hidden until their entity has held the target state that long. Chips without a duration key are untouched.
 
-`Status: Stable` · `Default: Off` · Settings: `Cmd/Ctrl + Shift + M`
+`Status: Stable` · `Default: Off` · Settings: `T`
 
 ## Use it
 
@@ -28,7 +28,7 @@ The chip config is read from the chip's own `host._config` first, falling back t
 
 ## Turn it on
 
-It's off by default — fresh installs start clean and you switch on what you want. Updates never change your saved toggles. Press `Cmd/Ctrl + Shift + M` (or run `HATweaks.openSettings()` in the browser console) and switch on **Chips: show after active for**. There are no per-item switches — a chip opts in the moment it carries a parseable duration.
+It's off by default — fresh installs start clean and you switch on what you want. Updates never change your saved toggles. Press `T` (or run `HATweaks.openSettings()` in the browser console) and switch on **Chips: show after active for**. There are no per-item switches — a chip opts in the moment it carries a parseable duration.
 
 ## FAQ
 

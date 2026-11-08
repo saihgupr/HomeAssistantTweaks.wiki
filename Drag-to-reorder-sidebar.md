@@ -2,11 +2,11 @@
 
 > Hold and drag sidebar items into the order you want. Mouse drags lift as soon as you move; touch lifts after a short hold. The order saves to Home Assistant itself, so it syncs across devices and matches Edit sidebar.
 
-`Status: Stable` · `Default: Off` · `Since: v1.13.0` · Settings: `Cmd/Ctrl + Shift + M`
+`Status: Stable` · `Default: Off` · `Since: v1.13.0` · Settings: `T`
 
 ## Use it
 
-1. Press `Cmd/Ctrl + Shift + M` and switch on **Drag to reorder sidebar**.
+1. Press `T` and switch on **Drag to reorder sidebar**.
 2. Hover a sidebar item and drag it up or down. A floating copy follows the pointer and an accent line shows where it will land.
 3. Release. The list re-renders in the new order and saves.
 
