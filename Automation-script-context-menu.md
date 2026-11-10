@@ -1,18 +1,20 @@
 # Automation + script context menu
 
-> Right-click (or long-press on touch) an automation or script row to jump straight to Edit or Delete, in place, without a page reload.
+> Right-click (or long-press on touch) an automation or script row to jump straight to Edit or Delete, in place, without a page reload. Works on dashboards, in configuration tables, and in quick search.
 
 `Status: Stable` · `Default: Off` · Settings: `T`
 
 ## Use it
 
-Right-click an automation or script entity row in a dashboard, a Lovelace card, or a `/config` table. On touch, press and hold about 550 ms without moving your finger.
+Right-click an automation or script entity row in a dashboard, a Lovelace card, a `/config` table, or a quick search result (`E` / `Ctrl+K`). On touch, press and hold about 550 ms without moving your finger.
+
+In quick search, the menu opens above the results. Dismissing it keeps the search open; picking Edit or Delete closes the search first, then performs the action.
 
 - **Edit:** opens `/config/automation/edit/<id>` or `/config/script/edit/<id>` in place (no full page reload).
 - **Delete:** asks for confirmation, then deletes through HA's native config API.
 - **Close it:** click outside the menu, right-click the backdrop, or press **Escape**.
 
-The menu stays out of your way: right-clicks inside text fields, dialogs, dropdowns, more-info popups, and the tweak's own UI pass through to the browser. Inside `/config/automation/edit/*` and `/config/script/edit/*` this menu yields to the [Editor row context menu](Editor-row-context-menu), so a right-click on a trigger/condition/action row never shows Edit/Delete here.
+The menu stays out of your way: right-clicks inside text fields, dropdowns, more-info popups, and the tweak's own UI pass through to the browser. The quick search dialog is the one exception: automation and script results get the menu. Inside `/config/automation/edit/*` and `/config/script/edit/*` this menu yields to the [Editor row context menu](Editor-row-context-menu), so a right-click on a trigger/condition/action row never shows Edit/Delete here.
 
 ## Turn it on
 
@@ -26,10 +28,8 @@ Option | What it does | To begin with
 --- | --- | ---
 **Edit** | Navigates directly to the automation/script editor in place | On
 **Delete** | Confirms, then deletes the automation/script | On
-**Run** *(in progress)* | Triggers the automation or runs the script immediately | Off
-**Turn on/off** *(in progress)* | Toggles an automation's enabled state (scripts stay on) | Off
-**View traces** *(in progress)* | Opens the execution trace page in place | Off
-**Copy entity ID** *(in progress)* | Copies e.g. `automation.morning_routine` to the clipboard | Off
+
+Run, Turn on/off, View traces, and Copy entity ID are planned but not exposed in settings yet.
 
 ## FAQ
 

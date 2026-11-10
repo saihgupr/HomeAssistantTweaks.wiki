@@ -2,7 +2,7 @@
 
 > Fast answers to the most common "why doesn't it…?" moments. Tweak-specific detail lives on each guide page.
 
-`Docs for v1.18.19` · Settings: `T` · Console: `HATweaks.openSettings()`
+`Docs for v1.19.0` · Settings: `T` · Console: `HATweaks.openSettings()`
 
 ---
 
@@ -76,9 +76,16 @@ Switch on **Drag to reorder sidebar** in settings, then drag any main-navigation
 </details>
 
 <details>
+<summary><b>Does the automation menu work in quick search?</b></summary>
+
+Yes. Press `E` or `Ctrl+K`, then right-click an automation or script result. It uses the same settings toggle and the same Edit/Delete actions. Dismissing the menu keeps the search open; picking Edit or Delete closes the search first. See [Automation + script context menu](Automation-script-context-menu).
+
+</details>
+
+<details>
 <summary><b>How do I get the Marketplace into the sidebar?</b></summary>
 
-Add the `panel_custom` block from [Marketplace sidebar entry](Marketplace-sidebar-entry), copy `marketplace-redirect.js` to `<config>/www/`, and restart Home Assistant. The item then shows in the sidebar and in Edit sidebar like any built-in entry. It is admin-only by design.
+Press `T`, switch on **Marketplace sidebar entry**, and the row appears in the sidebar. No `panel_custom` block, no `marketplace-redirect.js`, and no restart. It is admin-only. See [Marketplace sidebar entry](Marketplace-sidebar-entry).
 
 </details>
 
