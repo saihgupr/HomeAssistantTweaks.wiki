@@ -2,7 +2,7 @@
 
 > Small, native-feeling quality-of-life tweaks for the Home Assistant frontend. No YAML edits, no restarts after setup — just toggle and go.
 
-`Docs for v1.19.0` · Settings: **`T`** · Console: `HATweaks.openSettings()`
+`Docs for v1.19.1` · Settings: **`T`** · Console: `HATweaks.openSettings()`
 
 ---
 
@@ -10,7 +10,7 @@
 
 1. Install via **Settings -> Marketplace -> Add from link** (on older versions: **Marketplace -> Custom repositories**), category **Plugin**, or copy `ha-tweaks.js` and `ha-tweaks-loader.js` to `<config>/www/`.
 2. Add the `extra_module_url` loader line from the [main repo README](https://github.com/saihgupr/HomeAssistantTweaks#installation), then restart Home Assistant once.
-3. Hard-refresh (`Cmd/Ctrl + Shift + R`), confirm `[HA Tweaks v1.19.0] Initialized` in the console.
+3. Hard-refresh (`Cmd/Ctrl + Shift + R`), confirm `[HA Tweaks v1.19.1] Initialized` in the console.
 4. Press **`T`** anywhere in HA to toggle tweaks. Changes apply instantly and sync per HA user across desktop and the Companion App.
 
 > [!TIP]
@@ -22,7 +22,7 @@
 
 | Category | What you get | Start here |
 |---|---|---|
-| **Context menus** | Right-click automations, scripts, editor rows, empty dashboard space, and quick search results | [Automation + script context menu](Automation-script-context-menu) |
+| **Context menus** | Right-click automations, scripts, entity popups, editor rows, empty dashboard space, and quick search results | [Automation + script context menu](Automation-script-context-menu) |
 | **Calmer editor** | Editors open collapsed with a Collapse All / Expand All button | [Auto-collapse editor](Auto-collapse-editor) |
 | **Faster dashboards** | Instant hold actions, smarter Mushroom chips | [Right-click = long press](Right-click-long-press) |
 | **Sidebar** | A native Marketplace entry in the sidebar and Edit sidebar | [Marketplace sidebar entry](Marketplace-sidebar-entry) |
@@ -34,7 +34,7 @@
 
 | Tweak | What it does | Status | Guide |
 |---|---|:---:|:---:|
-| **Automation + script context menu** | Right-click any automation/script row for Edit / Delete in place on dashboards, in config tables, and in quick search | Stable | [Guide](Automation-script-context-menu) |
+| **Automation + script context menu** | Right-click any automation/script row for Edit / Delete in place on dashboards, in config tables, in quick search, and in the entity popup | Stable | [Guide](Automation-script-context-menu) |
 | **Editor row context menu** | Right-click trigger / condition / action rows for Duplicate, Copy, Cut, YAML toggle, Disable, Run, Delete | Stable | [Guide](Editor-row-context-menu) |
 | **Auto-collapse editor** | Editors open collapsed + toolbar Collapse All / Expand All | Stable | [Guide](Auto-collapse-editor) |
 | **Inline title rename** | Click the automation/script title in the editor header to rename it in place | Stable | [Guide](Inline-title-rename) |

@@ -2,7 +2,7 @@
 
 > Fast answers to the most common "why doesn't it…?" moments. Tweak-specific detail lives on each guide page.
 
-`Docs for v1.19.0` · Settings: `T` · Console: `HATweaks.openSettings()`
+`Docs for v1.19.1` · Settings: `T` · Console: `HATweaks.openSettings()`
 
 ---
 
@@ -79,6 +79,13 @@ Switch on **Drag to reorder sidebar** in settings, then drag any main-navigation
 <summary><b>Does the automation menu work in quick search?</b></summary>
 
 Yes. Press `E` or `Ctrl+K`, then right-click an automation or script result. It uses the same settings toggle and the same Edit/Delete actions. Dismissing the menu keeps the search open; picking Edit or Delete closes the search first. See [Automation + script context menu](Automation-script-context-menu).
+
+</details>
+
+<details>
+<summary><b>Does the menu work inside an entity popup?</b></summary>
+
+Yes, for automations and scripts. Open one (click its card, table row, or name), then right-click or long-press anywhere in the popup to get Edit and Delete without leaving the page. It is part of the same **Automation + script context menu** toggle and uses the same Edit / Delete switches, so switching the tweak off, or either item off, removes it from the popup too. Popups for other entity types keep the browser's own right-click menu. See [Automation + script context menu](Automation-script-context-menu).
 
 </details>
 
