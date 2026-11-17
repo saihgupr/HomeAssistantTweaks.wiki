@@ -29,7 +29,9 @@ The menu stays out of your way: right-clicks inside text fields, dropdowns, dial
 
 ## Turn it on
 
-It's off by default — fresh installs start clean and you switch on what you want. Updates never change your saved toggles. Press `T` (or run `HATweaks.openSettings()` in the browser console) and switch on **Automation + script context menu**. The entity popup and the arrow keys are part of that same switch, so there is nothing extra to enable. Turning individual items off under **Options** removes them from both the menu and the arrows.
+It's off by default — fresh installs start clean and you switch on what you want. Updates never change your saved toggles. Press `T` (or run `HATweaks.openSettings()` in the browser console) and switch on **Automation + script context menu**. The entity popup is part of that same switch, so there is nothing extra to enable. Turning individual items off under **Options** removes them from the popup too.
+
+Rows with children stay folded until you need them: the panel opens with every group collapsed, switching a tweak on opens its group, and a chevron on the right opens or closes it by hand. Searching always shows the rows that match.
 
 ## Options
 
@@ -39,7 +41,8 @@ Option | What it does | To begin with
 --- | --- | ---
 **Edit** | Navigates directly to the automation/script editor in place | On
 **Delete** | Confirms, then deletes the automation/script | On
-**Arrow keys in search and popup** | Turns the left/right arrow shortcuts off without losing the right-click menu | On
+
+The arrow keys have their own **Arrow keys in search and popup** row further down the panel, outside this group. It turns the shortcuts off without touching the menu.
 
 Run, Turn on/off, View traces, and Copy entity ID are planned but not exposed in settings yet.
 

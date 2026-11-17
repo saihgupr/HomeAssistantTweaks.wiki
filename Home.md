@@ -36,6 +36,7 @@
 |---|---|:---:|:---:|
 | **Automation + script context menu** | Right-click any automation/script row for Edit / Delete in place on dashboards, in config tables, in quick search, and in the entity popup, or use left arrow to delete and right arrow to edit in search and the popup | Stable | [Guide](Automation-script-context-menu) |
 | **Editor row context menu** | Right-click trigger / condition / action rows for Duplicate, Copy, Cut, YAML toggle, Disable, Run, Delete | Stable | [Guide](Editor-row-context-menu) |
+| **Arrow keys in search and popup** | Left arrow deletes, right arrow edits an automation or script in quick search and in its entity popup | Stable | [Guide](Automation-script-context-menu) |
 | **Auto-collapse editor** | Editors open collapsed + toolbar Collapse All / Expand All | Stable | [Guide](Auto-collapse-editor) |
 | **Inline title rename** | Click the automation/script title in the editor header to rename it in place | Stable | [Guide](Inline-title-rename) |
 | **Version history in editors** | Step through Version Control commits inside the editor and restore on save | Stable | [Guide](Version-history-in-editors) |

@@ -92,7 +92,7 @@ Yes, for automations and scripts. Open one (click its card, table row, or name),
 <details>
 <summary><b>What do the arrow keys do in search and in the popup?</b></summary>
 
-Left arrow deletes and right arrow edits the automation or script you are looking at. In quick search it acts on the highlighted result, with a small hint under the results showing both; in the entity popup it acts on the entity shown. Both follow the Edit and Delete switches, and the **Arrow keys in search and popup** switch turns the shortcuts off without touching the right-click menu. See [Automation + script context menu](Automation-script-context-menu).
+Left arrow deletes and right arrow edits the automation or script you are looking at. In quick search it acts on the highlighted result, with a small hint under the results showing both; in the entity popup it acts on the entity shown. Both follow the Edit and Delete switches, and the **Arrow keys in search and popup** row in settings turns the shortcuts off without touching the right-click menu. See [Automation + script context menu](Automation-script-context-menu).
 
 </details>
 
