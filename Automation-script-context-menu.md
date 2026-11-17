@@ -1,6 +1,6 @@
 # Automation + script context menu
 
-> Right-click (or long-press on touch) an automation or script row to jump straight to Edit or Delete, in place, without a page reload. Works on dashboards, in configuration tables, in quick search, and inside the entity's own popup.
+> Right-click (or long-press on touch) an automation or script row to jump straight to Edit or Delete, in place, without a page reload. Works on dashboards, in configuration tables, in quick search, and inside the entity's own popup. In search and in the popup, the arrow keys do the same two actions.
 
 `Status: Stable` · `Default: Off` · Settings: `T`
 
@@ -12,6 +12,15 @@ The same menu works inside the entity popup. Open an automation or script (click
 
 In quick search, the menu opens above the results. Dismissing it keeps the search open; picking Edit or Delete closes the search first, then performs the action.
 
+### Arrow keys
+
+There is a faster path on both surfaces. **Left arrow deletes, right arrow edits** the automation or script you are looking at:
+
+- In quick search, the keys act on the highlighted result, and a small strip under the results shows `← Delete` and `→ Edit` while an automation or script row is selected.
+- In the entity popup, the keys act on the entity it shows. Deleting keeps the popup open and asks for confirmation in front of it.
+
+Both keys follow the options below, so turning Edit or Delete off removes that half. When the highlighted row or the open popup is another entity type (a light, a sensor, and so on) the arrows behave normally again.
+
 - **Edit:** opens `/config/automation/edit/<id>` or `/config/script/edit/<id>` in place (no full page reload).
 - **Delete:** asks for confirmation, then deletes through HA's native config API.
 - **Close it:** click outside the menu, right-click the backdrop, or press **Escape**.
@@ -20,7 +29,7 @@ The menu stays out of your way: right-clicks inside text fields, dropdowns, dial
 
 ## Turn it on
 
-It's off by default — fresh installs start clean and you switch on what you want. Updates never change your saved toggles. Press `T` (or run `HATweaks.openSettings()` in the browser console) and switch on **Automation + script context menu**. The entity popup is part of that same switch, so there is nothing extra to enable. Turning individual items off under **Options** removes them from the popup too.
+It's off by default — fresh installs start clean and you switch on what you want. Updates never change your saved toggles. Press `T` (or run `HATweaks.openSettings()` in the browser console) and switch on **Automation + script context menu**. The entity popup and the arrow keys are part of that same switch, so there is nothing extra to enable. Turning individual items off under **Options** removes them from both the menu and the arrows.
 
 ## Options
 
@@ -30,6 +39,7 @@ Option | What it does | To begin with
 --- | --- | ---
 **Edit** | Navigates directly to the automation/script editor in place | On
 **Delete** | Confirms, then deletes the automation/script | On
+**Arrow keys in search and popup** | Turns the left/right arrow shortcuts off without losing the right-click menu | On
 
 Run, Turn on/off, View traces, and Copy entity ID are planned but not exposed in settings yet.
 

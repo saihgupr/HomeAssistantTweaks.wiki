@@ -2,7 +2,7 @@
 
 > Fast answers to the most common "why doesn't it…?" moments. Tweak-specific detail lives on each guide page.
 
-`Docs for v1.19.1` · Settings: `T` · Console: `HATweaks.openSettings()`
+`Docs for v1.21.0` · Settings: `T` · Console: `HATweaks.openSettings()`
 
 ---
 
@@ -86,6 +86,13 @@ Yes. Press `E` or `Ctrl+K`, then right-click an automation or script result. It 
 <summary><b>Does the menu work inside an entity popup?</b></summary>
 
 Yes, for automations and scripts. Open one (click its card, table row, or name), then right-click or long-press anywhere in the popup to get Edit and Delete without leaving the page. It is part of the same **Automation + script context menu** toggle and uses the same Edit / Delete switches, so switching the tweak off, or either item off, removes it from the popup too. Popups for other entity types keep the browser's own right-click menu. See [Automation + script context menu](Automation-script-context-menu).
+
+</details>
+
+<details>
+<summary><b>What do the arrow keys do in search and in the popup?</b></summary>
+
+Left arrow deletes and right arrow edits the automation or script you are looking at. In quick search it acts on the highlighted result, with a small hint under the results showing both; in the entity popup it acts on the entity shown. Both follow the Edit and Delete switches, and the **Arrow keys in search and popup** switch turns the shortcuts off without touching the right-click menu. See [Automation + script context menu](Automation-script-context-menu).
 
 </details>
 
